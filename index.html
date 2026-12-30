@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebCal — 둘이 쓰는 사진 달력</title>
+  <meta name="description" content="함께한 날의 사진과 짧은 메모를 달력에 남기고, 날짜와 장소로 다시 찾아보세요.">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:title" content="WebCal — 둘이 쓰는 사진 달력">
+  <meta property="og:description" content="함께한 날의 사진과 짧은 메모를 달력에 남기고, 날짜와 장소로 다시 찾아보세요.">
+  <meta property="og:image" content="https://mmking7.github.io/WebCal-Intro/assets/preview.jpg">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://mmking7.github.io/WebCal-Intro/">
+  <link rel="icon" href="assets/webcal.png">
+  <link rel="preload" as="font" href="assets/pretendard.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="demo.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <a class="logo" href="./"><img width="39" height="39" src="assets/webcal.png" alt="">WebCal</a>
+      <nav aria-label="홈페이지 메뉴">
+        <a href="./#tour">기능 소개</a>
+        <a href="./#storage">사진 보관</a>
+        <a href="./#faq">자주 묻는 질문</a>
+      </nav>
+      <a class="open" href="https://web-cal-mu.vercel.app/">WebCal 열기 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap lead">
+        <div class="intro">
+          <h1>둘이 쓰는 달력,<br>함께 쌓는 <em>추억<svg viewBox="0 0 150 15" aria-hidden="true"><path d="M4 12Q58 0 145 7Q80 6 39 13" stroke="#87caff" stroke-width="6" stroke-linecap="round" fill="none"/></svg></em></h1>
+          <p>함께한 날의 사진과 짧은 메모를 남겨요.<br>WebCal에서 달력을 넘기며 그날을 다시 만나요.</p>
+          <div class="actions"><a class="open" href="https://web-cal-mu.vercel.app/">WebCal 열기 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="#tour">기능 둘러보기 <span aria-hidden="true">↓</span></a></div>
+        </div>
+        <div class="scene" role="group" aria-label="예시 달력에서 사진을 선택해 보세요">
+          <div class="paper">
+            <i></i><i></i>
+            <div class="month">2026년 6월</div>
+            <div class="week" aria-hidden="true"><span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
+            <div class="days">
+              <span></span>
+              <span>1</span>
+              <button type="button" aria-label="6월 2일 산책길에 만난 꽃밭" aria-pressed="false"><img src="assets/flowers.webp" alt="산책길에 만난 꽃밭"><span>2</span></button>
+              <span>3</span>
+              <span>4</span>
+              <span>5</span>
+              <button type="button" aria-label="6월 6일 호수 한가운데서" aria-pressed="false"><img src="assets/lake.webp" alt="호수 한가운데서"><span>6</span></button>
+              <span>7</span>
+              <button type="button" aria-label="6월 8일 둘이서 느린 아침" aria-pressed="false"><img src="assets/breakfast.webp" alt="둘이서 느린 아침"><span>8</span></button>
+              <span>9</span>
+              <span>10</span>
+              <button type="button" aria-label="6월 11일 바다 보러 가는 길" aria-pressed="false"><img src="assets/coast.webp" alt="바다 보러 가는 길"><span>11</span></button>
+              <span>12</span>
+              <span>13</span>
+              <button type="button" aria-label="6월 14일 단골 카페 창가 자리" aria-pressed="false"><img src="assets/coffee.webp" alt="단골 카페 창가 자리"><span>14</span></button>
+              <span>15</span>
+              <span>16</span>
+              <button type="button" aria-label="6월 17일 노을 따라 자전거 한 바퀴" aria-pressed="true"><img src="assets/bike.webp" alt="노을 따라 자전거 한 바퀴"><span>17</span></button>
+              <span>18</span>
+              <span>19</span>
+              <span>20</span>
+              <span>21</span>
+              <button type="button" aria-label="6월 22일 골목마다 알록달록" aria-pressed="false"><img src="assets/town.webp" alt="골목마다 알록달록"><span>22</span></button>
+              <span>23</span>
+              <button type="button" aria-label="6월 24일 맨발로 걷던 모래사장" aria-pressed="false"><img src="assets/sea.webp" alt="맨발로 걷던 모래사장"><span>24</span></button>
+              <span>25</span>
+              <span>26</span>
+              <span>27</span>
+              <button type="button" aria-label="6월 28일 정상까지 한 걸음 더" aria-pressed="false"><img src="assets/walk.webp" alt="정상까지 한 걸음 더"><span>28</span></button>
+              <span>29</span>
+              <button type="button" aria-label="6월 30일 별이 쏟아지던 밤" aria-pressed="false"><img src="assets/night.webp" alt="별이 쏟아지던 밤"><span>30</span></button>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+          <figure aria-live="polite">
+            <img src="assets/bike.webp" alt="노을 따라 자전거 한 바퀴">
+            <figcaption><span>6월 17일</span>노을 따라 자전거 한 바퀴</figcaption>
+          </figure>
+          <svg class="heart" viewBox="0 0 84 79" aria-hidden="true"><path d="M43 71C24 54-6 28 9 15Q23 2 38 32C43 1 75-3 74 21Q74 44 43 71Z" fill="#ff837b" stroke="#ff645b" stroke-linejoin="round" stroke-width="5"/><path d="M52 22q4-9 11-9" stroke="white" stroke-linecap="round" stroke-width="4" fill="none"/></svg>
+          <div class="hint"><svg viewBox="0 0 74 47" aria-hidden="true"><path d="M72 40Q20 53 9 5M3 23L9 4L27 15" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>사진을 눌러 보세요</div>
+        </div>
+      </div>
+    </section>
+    <section id="tour" class="wrap section">
+      <p class="label">기능 소개</p>
+      <h2>그날을 기억하는 세 가지 방법</h2>
+      <div class="screens">
+        <article><h3>한 줄로 남겨요</h3><p>사진에 그날의 기분과 태그를 덧붙여요.</p><img loading="lazy" src="assets/screen1.webp" width="390" height="844" alt="자전거를 탄 날의 사진과 메모를 담은 기록 상세 화면"></article>
+        <article><h3>사진으로 돌아봐요</h3><p>최근 기록을 사진첩처럼 모아 봐요.</p><img loading="lazy" src="assets/screen3.webp" width="390" height="844" alt="최근 기록을 사진으로 보여 주는 홈 화면"></article>
+        <article><h3>단서 하나로 찾아요</h3><p>장소나 메모 속 단어로 그날을 찾아요.</p><img loading="lazy" src="assets/screen2.webp" width="390" height="844" alt="제목, 메모, 장소, 태그로 검색하는 전체 기록 화면"></article>
+      </div>
+      <p class="note">예시 사진과 기록으로 구성한 WebCal 화면입니다.</p>
+    </section>
+    <section id="storage">
+      <div class="wrap section split">
+        <div><p class="label">사진 보관</p><h2>우리 사진은<br>어디에 저장될까요?</h2></div>
+        <div class="text">
+          <h3>기기와 공유 공간</h3>
+          <p>혼자 쓰는 기록은 이 브라우저에 저장돼요. 공유 공간을 쓰면 기록과 사진을 Supabase에 저장해 초대한 사람과 함께 볼 수 있어요.</p>
+          <h3>Google Drive 연결 <small>준비 중</small></h3>
+          <p>공간 관리자가 Google Drive를 연결하면 새 사진의 압축본을 관리자의 Drive에 보관해요. 달력에 필요한 기록과 작은 미리보기는 Supabase에 남아요.</p>
+          <p>WebCal은 사진을 저장하고 참여자에게 보여주기 위해 앱이 만들거나 사용자가 앱과 공유한 파일에 한해 접근 권한을 요청해요. 참여자가 각자 Google 계정을 연결할 필요는 없어요.</p>
+          <a href="privacy.html#google">Google 데이터 이용과 삭제 방법 보기 →</a>
+        </div>
+      </div>
+    </section>
+    <section id="faq" class="wrap section split">
+      <div><p class="label">도움말</p><h2>자주 묻는 질문</h2></div>
+      <div class="text">
+        <details><summary>둘이 같은 달력을 보려면 어떻게 하나요?</summary><p>마이 메뉴에서 공유 공간을 만들고 상대에게 초대 링크를 보내세요. 기록을 함께 남기려면 편집 링크를, 보기만 하려면 읽기 전용 링크를 사용하세요. 링크를 가진 사람이 접근할 수 있으니 공개된 곳에 올리지 마세요.</p></details>
+        <details><summary>사진을 올리고 바로 창을 닫아도 되나요?</summary><p>기록을 저장하고 사진 전송이 끝날 때까지 기다려 주세요. Drive 연결 기능에서는 서버가 사진을 모두 접수하면 창을 닫아도 서버가 이전을 계속해요. 접수 전에 끊겼다면 같은 기기와 브라우저에서 다시 열어 주세요.</p></details>
+        <details><summary>촬영 원본도 보관되나요?</summary><p>Drive 연결 공간에는 새로 올린 사진의 압축본과 미리보기가 저장돼요. 원본이 필요하면 기기나 별도의 백업 공간에 보관해 주세요.</p></details>
+        <details><summary>기기를 바꿔도 기록이 남아 있나요?</summary><p>공유 공간은 새 기기에서 유효한 링크로 다시 열 수 있어요. 이 브라우저에만 있는 기록은 자동으로 옮겨지지 않으니 기기를 바꾸거나 브라우저 데이터를 지우기 전에 백업하세요.</p></details>
+        <details><summary>어디에 문의하면 되나요?</summary><p><a href="https://github.com/MMking7/WebCal-Intro/issues">WebCal 문의 게시판</a>에 남겨 주세요. 공개 게시판이므로 사진, 초대 링크, 개인 정보나 인증 정보는 적지 마세요.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="logo" href="./"><img width="30" height="30" src="assets/webcal.png" alt="">WebCal</a>
+      <div class="links">
+        <a href="privacy.html"><strong>개인정보처리방침</strong></a>
+        <a href="terms.html">이용약관</a>
+        <a href="https://github.com/MMking7/WebCal-Intro/issues">문의하기</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
